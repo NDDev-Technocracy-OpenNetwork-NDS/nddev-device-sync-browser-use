@@ -20,5 +20,5 @@ jobs:
       setup: true
       rust-version: 1.100.0
       rust-components: clippy,rustfmt
-      bun-version: 1.4.4
+      bun-version: 1.4.5
       tool-assets: .github/ci-tools.json

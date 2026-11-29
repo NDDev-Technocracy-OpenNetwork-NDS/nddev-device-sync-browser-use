@@ -25,7 +25,7 @@ jobs:
         with:
           rust-version: 1.100.0
           rust-components: clippy,rustfmt
-          bun-version: 1.4.4
+          bun-version: 1.4.5
       - name: Prepare locked module dependencies
         id: setup
         run: just setup
@@ -71,7 +71,7 @@ jobs:
         with:
           rust-version: 1.100.0
           rust-components: clippy,rustfmt
-          bun-version: 1.4.4
+          bun-version: 1.4.5
       - name: Prepare locked module dependencies
         id: setup
         run: just setup
