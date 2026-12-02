@@ -16,7 +16,7 @@
     "playwright-core": "1.65.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.9",
     "@types/bun": "1.4.5",
     "@types/chrome": "0.3.7",
     "@types/node": "26.6.6",
