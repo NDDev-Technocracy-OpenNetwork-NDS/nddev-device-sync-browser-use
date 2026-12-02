@@ -3,7 +3,7 @@
   "private": true,
   "license": "AGPL-3.0-only",
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "check": "tsc -p tsconfig.extension.json --noEmit && tsc -p tsconfig.executor.json && tsc -p tsconfig.e2e.json && tsc -p tsconfig.unit.json && biome check packages e2e",
     "test": "bun test packages/desktop/extension/test packages/executor/test",
@@ -16,8 +16,8 @@
     "playwright-core": "1.65.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@types/bun": "1.4.4",
+    "@biomejs/biome": "2.6.9",
+    "@types/bun": "1.4.5",
     "@types/chrome": "0.3.7",
     "@types/node": "26.6.6",
     "typescript": "7.0.2"
